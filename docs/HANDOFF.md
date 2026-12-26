@@ -73,3 +73,11 @@
 
 - 目前為 `v001 · Beta` 本機已驗收首次提交，尚無 GitHub 遠端倉與 Pages 部署。
 - 下一步：由常駐窗口「**GH 發布員**」依單線佇列執行建倉 `peterkuo/habit-grid`、推送 `main`、啟用 Pages、線上驗收與投遞 `directory-queue`。
+
+## GitHub 發布紀錄（GH 發布員）
+- **發布時間**：2026-12-26T14:35:33.562Z
+- **GitHub 儲存庫**：https://github.com/peterkuo/habit-grid（Public，分支 `main`）
+- **Pages 來源**：`main` 根目錄（`/`）
+- **正式網址**：https://peterkuo.github.io/habit-grid/
+- **發布版號**：v001
+- **公關佇列**：已透過 `publish-app.mjs habit-grid --sync --queue` 投遞至 `webApps` 待合批收錄。
